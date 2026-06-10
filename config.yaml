@@ -1,0 +1,380 @@
+interests:
+  description: |
+    Within AI safety, I care about: alignment, interpretability (mech interp,
+    SAEs, activation steering, representation engineering), scalable oversight,
+    eval methodology (especially for deception, sandbagging, sabotage),
+    deceptive alignment, model organisms of misalignment, control protocols,
+    and red-teaming.
+
+    I care about self improving AI, things like autoresearcher post train bench.
+
+    Within deep learning theory, I care about laws (especially compute-optimal 
+    and data-constrained regimes), feature learning dynamics, optimization landscapes, 
+    the science of LLM training, emergence, connections between mech interp 
+    findings and learning theory.
+
+    Also Agent capabilities evals, RL from AI feedback variants, formal 
+    verification, math for ML, cyber security and understanding various diverse 
+    AI risks and impacts and economics related to it.
+
+    Also wanna hear about latest developments in all fields, vision, robotics
+    LLMs. Also general more public oriented ai news and politics and governance
+    a bit.
+
+    I want relevant news from across the major sources, not just papers. In
+    particular: new model releases and research from the frontier labs (OpenAI,
+    Anthropic/Claude, Google DeepMind/Gemini, xAI/Grok, Meta) and the strongest
+    open-source / open-weight models (Llama, Mistral, Qwen, DeepSeek, GLM/Zhipu,
+    Kimi/Moonshot) — surface the actual model launches and technical reports,
+    not marketing or funding fluff. From the Alignment Forum, show me the best,
+    most substantive technical posts (alignment, interp, control, evals) and
+    skip low-effort or purely community/meta posts. For China, I want the key
+    developments — major Chinese model releases, notable lab/policy moves, and
+    high-signal analysis (e.g. ChinaTalk) — not routine coverage. Generally:
+    prioritize the signal (capable new models, strong safety/theory work, things
+    that change what researchers do next) over volume.
+
+  liked_papers: []
+    # Fill in 5-15 examples of papers I particularly liked, e.g.:
+    # - arxiv_id: "2310.01405"
+    #   note: "Representation engineering — exemplar of interp work I value"
+
+  # Authors I want extra weight on. Their items get a relevance floor of 8
+  # after Pass A — so they always survive threshold and rank near the top.
+  followed_authors: []
+    # - "Neel Nanda"
+    # - "Jacob Steinhardt"
+
+  # Authors I want to see EVERYTHING from. These bypass scoring entirely and
+  # render in their own digest section. Use sparingly.
+  always_include_authors:
+    # DL theory / optimization
+    - "Arthur Jacot"
+    - "Nikhil Ghosh"
+    - "Enric Boix Adsera"
+    - "Nika Haghtalab"
+    - "Dhruva Karkada"
+    - "Jamie Simon"
+    - "Joey Turnbull"
+    - "Ezra Edelman"
+    - "Ben Edelman"
+    - "Jeremy Cohen"
+    - "Damek Davis"
+    - "Alex Damian"
+    - "Sham Kakade"
+    - "Boaz Barak"
+    - "Bingbin Liu"
+    - "Cengiz Pehlevan"
+    - "Jascha Sohl-Dickstein"
+    - "Lawrence Saul"
+    - "Sanjoy Dasgupta"
+    - "Denny Wu"
+    - "Cyril Zhang"
+    - "Honam Wong"
+    - "Sadhika Malladi"
+    - "Sanjeev Arora"
+    - "Elad Hazan"
+    - "Clayton Sanford"
+    - "Daniel Hsu"
+    - "Surbhi Goel"
+    - "Abhishek Shetty"
+    - "David Blei"
+    - "Adam Block"
+    - "Audrey Huang"
+    - "Akshay Krishnamurthy"
+    - "Dylan J. Foster"
+    - "Jordan T. Ash"
+    - "Fan Chen"
+    - "Noah Golowich"
+    - "Mark Bedaywi"
+    - "Tengyu Ma"
+    - "Aditi Raghunathan"
+    - "Elizabeth Donoway"
+    # CS Theory
+    - "Nakul Verma"
+    - "Noah Bergam"
+    # Econ and stuff
+    - "Meena Jagadeesan"
+    # Empirical LLM folks
+    - "Kilian Q. Weinberger"
+    - "Aditi Raghunathan"
+    - "Tatsunori Hashimoto"
+    - "Percy Liang"
+    - "Bin Yu"
+    - "Dat Tran"
+    # Safety / alignment / control
+    - "Paul Christiano"
+    - "Dave Banerjee"
+    - "Ryan Greenblatt"
+    - "Roger Grosse"
+    - "Jacob Steinhardt"
+    - "Collin Burns"
+    - "Leopold Aschenbrenner"
+    - "Stephen Casper"
+    - "Domenic Rosati"
+    - "Alexander Panfilov"
+    - "Maksym Andriushchenko"
+    - "Stuart Russell"
+    - "Bruce W. Lee"
+    - "Davis Brown"
+    - "Dylan Hadfield-Menell"
+    # Mech interp / NLP / models
+    - "David Bau"
+    - "Danqi Chen"
+    - "Luke Zettlemoyer"
+    - "Peter Henderson"
+    # Agents / cheating-agents crew
+    - "Eric Wong"
+    - "Adam Stein"
+    # Bloggers (also captured by RSS/scraper below, but listed here so any
+    # cross-posts elsewhere get caught too)
+    - "Jack Clark"
+    - "Zvi Mowshowitz"
+    # Org "authors" — names match the `author:` field on web_blog scrapers
+    # and RSS feeds below, so all their posts route into the auto-include section.
+    - "Anthropic Alignment Science"
+    - "Anthropic Interpretability"
+
+    - "AISI"
+    - "Apollo Research"
+    - "Goodfire AI"
+    # Frontier-lab research + new-model feeds (match RSS `author:` tags above)
+    - "OpenAI"
+    - "OpenAI Alignment"
+    - "Anthropic"
+    - "Google DeepMind"
+    - "Google AI"
+    - "Meta AI"
+    # xAI, open-weight + Chinese labs
+    - "xAI"
+    - "Mistral AI"
+    - "Cohere"
+    - "Thinking Machines"
+    - "Qwen"
+    # Safety / interp / theory orgs + bloggers
+    - "Redwood Research"
+    - "EleutherAI"
+    - "Lilian Weng"
+    - "Epoch AI"
+
+    # --- Recommended researchers (added per chat) ---
+    # Mech interp
+    - "Neel Nanda"
+    - "Chris Olah"
+    - "Trenton Bricken"
+    - "Josh Batson"
+    - "Jack Lindsey"
+    - "Sam Marks"
+    - "Nina Rimsky"
+    # Safety / deception / control
+    - "Evan Hubinger"
+    - "Buck Shlegeris"
+    - "Owain Evans"
+    - "Ethan Perez"
+    - "Dan Hendrycks"
+    - "Rohin Shah"
+    - "Mary Phuong"
+    - "Jan Leike"
+    - "Jacob Hilton"
+    # DL theory / scaling / training dynamics
+    - "Greg Yang"
+    - "Blake Bordelon"
+    - "Yasaman Bahri"
+    - "Jaehoon Lee"
+    - "Jared Kaplan"
+    - "Ethan Dyer"
+    - "Naomi Saphra"
+    - "Aleksander Madry"
+
+sources:
+  arxiv:
+    enabled: true
+    categories: [cs.LG, cs.AI, cs.CL, stat.ML]
+    lookback_days: 10
+  semantic_scholar:
+    enabled: true
+  huggingface_daily:
+    enabled: true
+    lookback_days: 10
+  openreview:
+    enabled: false
+    venues: []
+  rss:
+    # --- Frontier labs: research + new model announcements ---
+    # An `author:` is appended to every item so the whole feed routes into the
+    # always-include section (matched against always_include_authors below).
+    # This guarantees model releases + research from these labs always show,
+    # at the cost of also surfacing their non-research posts (funding, policy).
+
+    # OpenAI — research, product, and model announcements
+    - url: "https://openai.com/news/rss.xml"
+      name: "openai-news"
+      author: "OpenAI"
+    - url: "https://openai.com/blog/rss.xml"
+      name: "openai-blog"
+      author: "OpenAI"
+    # OpenAI Alignment research blog (alignment.openai.com). Items also carry
+    # their real per-author bylines; "OpenAI Alignment" is appended for routing.
+    - url: "https://alignment.openai.com/rss.xml"
+      name: "openai-alignment"
+      author: "OpenAI Alignment"
+    # Google DeepMind — research + Gemini
+    - url: "https://deepmind.google/blog/rss.xml"
+      name: "deepmind"
+      author: "Google DeepMind"
+    # Google — AI / Gemini product & model launches (blog.google)
+    - url: "https://blog.google/technology/ai/rss/"
+      name: "google-ai"
+      author: "Google AI"
+    # Anthropic — Claude model + company news. Anthropic publishes no official
+    # RSS, so this uses a community-maintained mirror (Olshansk/rss-feeds).
+    - url: "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml"
+      name: "anthropic-news"
+      author: "Anthropic"
+    # Meta AI — research + Llama models (community-maintained mirror)
+    - url: "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_meta_ai.xml"
+      name: "meta-ai"
+      author: "Meta AI"
+
+    # xAI — Grok models + research (community-maintained mirror; no official RSS)
+    - url: "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_xainews.xml"
+      name: "xai-news"
+      author: "xAI"
+    # Mistral — open-weight models + research (community-maintained mirror)
+    - url: "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_mistral.xml"
+      name: "mistral"
+      author: "Mistral AI"
+    # Cohere — open-weight models + research (community-maintained mirror)
+    - url: "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_cohere.xml"
+      name: "cohere"
+      author: "Cohere"
+    # Thinking Machines Lab (Murati/Schulman) — research blog "Connectionism"
+    - url: "https://thinkingmachines.ai/blog/index.xml"
+      name: "thinking-machines"
+      author: "Thinking Machines"
+
+    # --- Chinese labs + open-source model releases ---
+    # Qwen (Alibaba) — official blog feed
+    - url: "https://qwenlm.github.io/blog/index.xml"
+      name: "qwen"
+      author: "Qwen"
+    # HuggingFace blog — catch-all for open-source / Chinese model launches
+    # (DeepSeek, GLM/Zhipu, Kimi/Moonshot announce here; they have no official
+    # RSS of their own). High-volume, so SCORED normally rather than auto-shown.
+    - url: "https://huggingface.co/blog/feed.xml"
+      name: "huggingface-blog"
+
+    # --- Safety / interp / theory orgs (auto-included; low-volume, high-signal) ---
+    # Redwood Research — AI control protocols, model organisms
+    - url: "https://blog.redwoodresearch.org/feed"
+      name: "redwood"
+      author: "Redwood Research"
+    # EleutherAI — open research (interp, training, safety)
+    - url: "https://blog.eleuther.ai/index.xml"
+      name: "eleuther"
+      author: "EleutherAI"
+    # Lil'Log — Lilian Weng's technical deep-dives
+    - url: "https://lilianweng.github.io/index.xml"
+      name: "lilian-weng"
+      author: "Lilian Weng"
+    # Epoch AI — compute / scaling / AI economics + forecasting
+    - url: "https://epochai.substack.com/feed"
+      name: "epoch"
+      author: "Epoch AI"
+
+    # --- AI safety / governance commentary (scored normally) ---
+    # Authors I follow (below) still auto-include from these feeds via dc:creator.
+    - url: "https://www.alignmentforum.org/feed.xml"
+      name: "alignment-forum"
+    - url: "https://newsletter.safe.ai/feed"
+      name: "cais-safety-newsletter"
+    - url: "https://www.chinatalk.media/feed"
+      name: "chinatalk"
+    - url: "https://metr.org/feed.xml"
+      name: "metr"
+    - url: "https://jack-clark.net/feed/"
+      name: "import-ai"
+    - url: "https://thezvi.substack.com/feed"
+      name: "thezvi"
+
+  # Static blogs without RSS — scraped via CSS selectors.
+  # If selectors are omitted, falls back to heuristics (looks for h1/h2 etc.).
+  web_blogs:
+    # Davis Brown — essays
+    - name: "davis-brown"
+      index_url: "https://davisrbrown.com/blog/index.html"
+      item_selector: "a.home-blog-item"
+      title_selector: ".home-blog-title"
+      date_selector: ".home-blog-meta"
+      excerpt_selector: ".home-blog-note"
+      author: "Davis Brown"
+      lookback_days: 60
+
+    # Davis Brown — monthly Paper Feed (curated under-appreciated papers).
+    # /feed/index.html is a meta-refresh stub pointing at the latest issue;
+    # the scraper follows the refresh automatically. Each <li.paper-item>
+    # links straight to arxiv, so dedup merges them with the arxiv source.
+    - name: "davis-paper-feed"
+      index_url: "https://davisrbrown.com/feed/index.html"
+      item_selector: "li.paper-item"
+      title_selector: "a"
+      authors_selector: "span"   # parses the real paper authors, not "Davis Brown"
+      page_date_selector: "h3.mono-font"
+      lookback_days: 45
+
+    # Anthropic Alignment Science — alignment.anthropic.com
+    - name: "anthropic-alignment"
+      index_url: "https://alignment.anthropic.com/"
+      item_selector: "a.note"
+      title_selector: "h3"
+      date_selector: ".date"   # preceding-sibling fallback handles Distill template
+      excerpt_selector: ".description"
+      author: "Anthropic Alignment Science"
+      lookback_days: 60
+
+    # Anthropic Interpretability — transformer-circuits.pub
+    - name: "transformer-circuits"
+      index_url: "https://transformer-circuits.pub/"
+      item_selector: "a.note, a.paper"
+      title_selector: "h3"
+      date_selector: ".date"
+      excerpt_selector: ".description"
+      author: "Anthropic Interpretability"
+      lookback_days: 60
+
+    # AISI Blog
+    - name: "aisi"
+      index_url: "https://www.aisi.gov.uk/blog"
+      item_selector: "div.card.in-grid"
+      title_selector: "h3"
+      date_selector: "[fs-list-field=date]"
+      excerpt_selector: "[fs-list-field=description]"
+      author: "AISI"
+      lookback_days: 30
+
+    # Apollo Research science posts
+    - name: "apollo"
+      index_url: "https://www.apolloresearch.ai/science"
+      item_selector: "div.block.t--fade.mh"
+      title_selector: "h4"
+      date_selector: ".date"
+      author: "Apollo Research"
+      lookback_days: 90
+      date_dayfirst: true   # Apollo uses DD/MM/YYYY
+
+  # NOTE: anthropic.com/research itself isn't scraped — its Next.js HTML
+  # smushes category/date/title into one anchor's text without consistent
+  # delimiters, so titles come out messy. The two Anthropic blogs above
+  # (alignment + interpretability) cover the safety+interp work; the rest
+  # of /research is product/societal/economic posts.
+
+pipeline:
+  this_week_count: 50
+  resurface_count: 10
+  resurface_window_days: 90
+  score_threshold: 6
+  score_batch_size: 25
+  models:
+    score: "claude-haiku-4-5"
+    select: "claude-sonnet-4-6"
+    summarize: "claude-haiku-4-5"

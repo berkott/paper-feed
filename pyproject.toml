@@ -1,0 +1,27 @@
+[project]
+name = "paper-feed"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Berkan Ottlik", email = "berkott3002@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=0.97.0",
+    "beautifulsoup4>=4.12.0",
+    "feedparser>=6.0.12",
+    "httpx>=0.28.1",
+    "pydantic>=2.13.3",
+    "python-dateutil>=2.9.0.post0",
+    "python-dotenv>=1.2.2",
+    "pyyaml>=6.0.3",
+    "rapidfuzz>=3.14.5",
+]
+
+[project.scripts]
+paper-feed = "paper_feed:main"
+
+[build-system]
+requires = ["uv_build>=0.11.3,<0.12.0"]
+build-backend = "uv_build"
